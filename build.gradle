@@ -1,0 +1,16 @@
+plugins {
+    id 'net.fabricmc.fabric-loom-remap' version '1.14-SNAPSHOT'
+}
+
+version = '1.0.0'
+base.archivesName = 'azarloos-crystal-optimizer-1.21.11'
+
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.11'
+    mappings loom.officialMojangMappings()
+    modImplementation 'net.fabricmc:fabric-loader:0.18.1'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+}
