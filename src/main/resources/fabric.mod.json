@@ -4,9 +4,13 @@
   "version": "1.0.0",
   "name": "Azarloo's Crystal Optimizer",
   "description": "Removes an end crystal on your screen as soon as you hit it. No automation.",
-  "authors": ["Azarloo"],
+  "authors": [
+    "Azarloo"
+  ],
   "environment": "client",
-  "mixins": ["azarloo.mixins.json"],
+  "mixins": [
+    "azarloo.mixins.json"
+  ],
   "depends": {
     "fabricloader": ">=0.18.1",
     "minecraft": "1.21.11",
@@ -14,5 +18,6 @@
   },
   "breaks": {
     "marlowcrystal": "*"
-  }
+  },
+  "icon": "assets/azarloos_crystal_optimizer/icon.png"
 }
